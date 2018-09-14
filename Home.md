@@ -1,1 +1,1 @@
-Welcome to the squirrelly wiki! SquirrellyJS is a great template engine (if I do say so myself) and I'm sure you'll love using it.
+Welcome to the squirrelly wiki! SquirrellyJS is a great template engine and I hope you'll like using it. Head over to the docs at [https://squirrelly.js.org](https://squirrelly.js.org) to learn about templating syntax, the API, and find helpful tutorials and recipes.
